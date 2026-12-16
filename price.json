@@ -1,10 +1,10 @@
 {
   "ticker": "VWRL",
   "currency": "GBP",
-  "price": 131.32,
-  "checkedAt": "2026-12-16T09:00:17.231Z",
-  "scheduledAt": "2026-12-16T09:00:16.000Z",
-  "reportHourUK": 9,
+  "price": 131.33,
+  "checkedAt": "2026-12-16T12:00:17.201Z",
+  "scheduledAt": "2026-12-16T12:00:16.000Z",
+  "reportHourUK": 12,
   "date": "2026-12-16",
   "source": "Trading 212",
   "status": "success"
